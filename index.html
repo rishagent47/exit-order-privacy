@@ -64,7 +64,7 @@
 <main>
 
   <h1>Privacy Policy</h1>
-  <p class="sub">Exit Order &middot; <code>com.hakaru.exitorder</code> &middot; Last updated 20 November 2026</p>
+  <p class="sub">Exit Order &middot; <code>com.hakaru.exitorder</code> &middot; Last updated 5 December 2026</p>
 
   <p class="lede">
     <strong>Exit Order collects as little as it can.</strong> There are no
@@ -72,7 +72,9 @@
     <strong>ads served by Google AdMob</strong>, which is how it stays free.
     Two further features use Google services: <strong>cloud save</strong>,
     which is on unless you switch it off, and <strong>notifications</strong>,
-    only if you allow them.
+    only if you allow them. From version 1.7.0 there is an optional one-time
+    purchase, <strong>Exit Order Premium</strong>, paid through Google Play;
+    we never see your payment details.
   </p>
 
   <h2>Information we collect</h2>
@@ -116,6 +118,19 @@
   <p>Apart from Google acting as our ad provider as described above, we do
     not sell, rent or share any of this with anyone else.</p>
 
+  <h2>Purchases</h2>
+  <p>
+    Exit Order Premium is a one-time in-app purchase sold through
+    <strong>Google Play</strong>. Google Play takes the payment and holds your
+    payment and billing details under its own terms and the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>;
+    we never receive your card or bank details, name or address. The game asks
+    Google Play only whether Premium is owned on your Google account (for
+    example when you start the game or tap <em>Restore purchase</em>), and
+    remembers the answer on your phone so Premium works offline. We do not
+    send any of this to servers of our own.
+  </p>
+
   <h2>Reminders on your phone</h2>
   <p>
     Daily reminders (a streak about to break, today's puzzle) are worked out
@@ -152,6 +167,11 @@
       privacy information</a>.
     </li>
     <li>
+      <strong>Google Play Billing</strong> (Google), for the optional Premium
+      purchase. See the <a href="https://policies.google.com/privacy">Google
+      Privacy Policy</a>.
+    </li>
+    <li>
       <strong>Google Play Games Services</strong> (Google), for cloud save.
       See the <a href="https://policies.google.com/privacy">Google Privacy
       Policy</a>.
@@ -172,6 +192,8 @@
       Privacy &rarr; Ads</em>).</li>
     <li><code>RECEIVE_BOOT_COMPLETED</code>: so reminders already scheduled
       still arrive after your phone restarts.</li>
+    <li><code>com.android.vending.BILLING</code>: lets the game offer the
+      optional Premium purchase through Google Play's billing system.</li>
   </ul>
   <p>No camera, microphone, location, contacts or storage permissions are
     requested.</p>
@@ -179,9 +201,12 @@
   <h2>Advertising and analytics</h2>
   <p>
     The game shows ads from Google AdMob: a full-screen ad between levels
-    from time to time (never during a puzzle, and never on your first day of
-    play), and an optional video you can choose to watch for an extra hint.
-    There are no banner ads. Ads may be personalised only where you have
+    from time to time (never during a puzzle, never in your first 10 levels,
+    and never right after a level you failed), and optional videos you can
+    choose to watch for a reward, such as an extra hint, an extra drop, a
+    doubled daily reward or skipping a level. There are no banner ads. If you
+    buy Premium, the full-screen ads between levels stop; the optional reward
+    videos stay available. Ads may be personalised only where you have
     agreed, or where the law allows it; you can opt out of personalised ads
     in Android's settings or under <em>Settings &rarr; Ad privacy
     choices</em> where that option is shown.
@@ -190,9 +215,11 @@
 
   <h2>Children</h2>
   <p>
-    The game is not directed at children under 13. It has no purchases and
-    no way to talk to other players, and we do not knowingly collect
-    personal information from children.
+    The game is not directed at children under 13. It has no way to talk to
+    other players, and we do not knowingly collect personal information from
+    children. The optional Premium purchase goes through Google Play, which
+    applies its own protections, such as purchase authentication and family
+    controls.
   </p>
 
   <h2 id="delete">Your choices and deleting your data</h2>
@@ -209,6 +236,11 @@
     <li><strong>Cloud save:</strong> turn off <em>Back up to Google Play
       Games</em> in Settings. To delete the saved copy, remove Exit Order's
       data in the Google Play Games app or from your Google account.</li>
+    <li><strong>Purchases:</strong> your purchase history is kept by Google
+      Play in your Google account; see the
+      <a href="https://policies.google.com/privacy">Google Privacy
+      Policy</a> to manage it. Premium stays with your Google account and can
+      be restored after reinstalling.</li>
     <li><strong>Everything on the phone:</strong> <em>Settings &rarr; Reset
       progress</em> erases every level, star and streak. Uninstalling removes
       all of it, the notification token included.</li>
